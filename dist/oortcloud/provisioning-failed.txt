@@ -1,0 +1,25 @@
+A provisioning job needs you
+
+Job {{jobName}} ({{action}}{{#product}} {{product}}{{/product}}) for {{organisationName}} failed {{attempts}} times and has stopped retrying. You're getting this because you have the Oortcloud Ops role in the console.
+
+  Customer:       {{organisationName}} ({{tenantId}})
+  Job:            {{jobName}}
+  Action:         {{action}}{{#product}} {{product}}{{/product}}
+  Customer told:  {{#customerTold}}Yes: "Setting up needs a hand from Oortcloud"{{/customerTold}}{{^customerTold}}No{{/customerTold}}
+
+THE ERROR
+
+{{error}}
+
+WHAT TO DO
+
+1. Find the cause from the error above and the provisioner's logs (afiax-services, namespace afiax).
+2. Fix it, then open the job and choose Retry: {{jobsUrl}}
+3. Check the portal shows the product as Active: the customer gets the "ready" email by themselves.
+
+WHAT HAPPENS NEXT
+
+Nothing retries on its own. Until you retry, the customer's portal shows "Needs Oortcloud"; everything else they have keeps working. The promise to them is the same working day.
+
+Sent by Oortcloud, Oort Cloud Computing Limited, the company behind Afiax Connected Healthcare.
+Oortcloud will never ask for your password by email or phone.

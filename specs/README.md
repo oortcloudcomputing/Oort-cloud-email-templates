@@ -15,6 +15,7 @@ supply. Write or update the spec first, then the template.
 | Signup confirmation | Oortcloud Console | [signup-confirmation.md](signup-confirmation.md) | [emails/signup-confirmation](../emails/signup-confirmation.mjml) | **Built** |
 | Services ready | Oortcloud Console | [services-ready.md](services-ready.md) | [emails/services-ready](../emails/services-ready.mjml) | **Built** |
 | Setup needs a hand (provisioning failed) | Oortcloud Console (`provisioning.py` `notify_failed`) | (in the template's .json) | [emails/setup-needs-a-hand](../emails/setup-needs-a-hand.mjml) | **Built** |
+| Provisioning failed (to Oortcloud Ops) | Oortcloud Console (`provisioning.py` `notify_failed`) | (in the template's .json) | [emails/provisioning-failed](../emails/provisioning-failed.mjml) | **Built** |
 | Welcome to Oortcloud (new staff) | Oortcloud Console (`staff.py` `send_welcome`) | (in the template's .json) | [emails/staff-welcome](../emails/staff-welcome.mjml) | **Built** |
 | Billing notices | Oortcloud Console | [billing-notice.md](billing-notice.md) | [emails/billing-notice](../emails/billing-notice.mjml) | **Built** |
 | Access review due or overdue | Oortcloud Console | [access-review.md](access-review.md) | [emails/access-review](../emails/access-review.mjml) | **Built** |
@@ -22,6 +23,12 @@ supply. Write or update the spec first, then the template.
 
 The console renders the `oortcloud` brand from `dist/python/oortcloud-email-templates.json`
 (copied to oortcloud_console/email_templates.json) with the same Mustache subset as Afiax FHIR.
+
+Marketing emails (product news, offers; build step 5) go only to people who answered **Yes** at
+signup (a required Yes/No, nothing preselected: Kenya DPA s.2, s.37, Regulations 2021 reg. 15) and
+are in the console's Email Group "Oortcloud News". Each one must carry
+`oortcloud_console.marketing.unsubscribe_url()` in its footer and `unsubscribe_headers()`
+(List-Unsubscribe, one click). Every email in the table above is a service email and goes either way.
 
 Sent outside this kit, branded where they are sent (ADR-015 §11):
 - Afiax IAM (Zitadel): invitation, set-up, password reset, email verification and password changed,

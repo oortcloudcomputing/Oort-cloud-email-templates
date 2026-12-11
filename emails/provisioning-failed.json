@@ -1,0 +1,28 @@
+{
+  "brand": "oortcloud",
+  "subject": "Provisioning failed: {{action}} for {{organisationName}}",
+  "fields": {
+    "organisationName": "The customer organisation.",
+    "tenantId": "The organisation ID (Console Tenant).",
+    "jobName": "The Console Provisioning Job's ID.",
+    "action": "The job's action, e.g. enable_product.",
+    "product": "Optional. The product the job was for.",
+    "attempts": "How many times it was tried.",
+    "error": "The end of the error, at most 2,000 characters. Provisioner output only: never patient data.",
+    "jobsUrl": "The console's Provisioning jobs page.",
+    "customerTold": "True when the customer was sent setup-needs-a-hand."
+  },
+  "samples": {
+    "pharmacy": {
+      "organisationName": "Mama Pharmacy",
+      "tenantId": "mama-pharmacy",
+      "jobName": "PJ-2026-00412",
+      "action": "enable_product",
+      "product": "PHARMACY",
+      "attempts": 5,
+      "error": "erpnext site job failed: Job new-site-mama-pharmacy has reached the specified backoff limit",
+      "jobsUrl": "https://console.oortcloudcomputing.co.ke/console/jobs",
+      "customerTold": true
+    }
+  }
+}
