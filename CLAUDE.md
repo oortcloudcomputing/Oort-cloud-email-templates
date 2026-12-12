@@ -121,8 +121,10 @@ node scripts/render-logos.mjs         # after a logo change: brand/*.png (then u
   generated from `head.template.mjml` / `header.template.mjml` with the design system's tokens
   (`tokens.css` + `themes/afiax.css` or `themes/oortcloud.css`, read from the sibling clone
   `../oortcloud-design-system` or `DESIGN_SYSTEM=`). Edit the templates, never the generated files.
-  Email bodies use only the design system's neutral colours (ink `#16191f`, muted `#6b7280`, soft
-  `#f4f6f9`), which both themes share. The orange warning box is the one colour of our own.
+  The **Precision** theme is layered on by default (as on the websites; `THEME=brand` leaves it off):
+  Archivo, square corners, monochrome with red `#f50537`; the logo tells the brands apart. Email bodies
+  may use only the theme's neutrals (ink `#000000`, muted `#666666`, soft `#f2f2f2`, line) and white;
+  the sync script fails on any other colour. The orange warning box is the one colour of our own.
 - **Logos are hosted PNGs** (Gmail and Outlook don't show SVG): www.afiax.africa/brand/email/afiax-logo.png
   and www.oortcloudcomputing.co.ke/brand/email/oortcloud-logo.png, rendered at 3x by `render-logos.mjs`
   from the websites' SVGs. The alt text names the brand when images are blocked.

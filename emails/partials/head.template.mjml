@@ -6,9 +6,9 @@
       <meta name="color-scheme" content="light" />
       <meta name="supported-color-schemes" content="light" />
     </mj-raw>
-    <mj-font name="Inter" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&amp;display=swap" />
+    <mj-font name="Archivo" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap" />
     <mj-attributes>
-      <mj-all font-family="Inter, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" />
+      <mj-all font-family="Archivo, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" />
       <mj-section padding="0" />
       <mj-text color="%body%" font-size="15px" line-height="1.6" padding="0 0 14px 0" />
       <mj-button background-color="%accent%" color="#ffffff" border-radius="%radius-btn%" font-size="15px" font-weight="700" inner-padding="13px 28px" padding="6px 0 10px 0" align="left" />

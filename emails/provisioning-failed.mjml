@@ -5,7 +5,7 @@
     <mj-preview>Job {{jobName}} used up its {{attempts}} attempts. Fix the cause, then retry it.</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#f4f6f9" width="600px">
+  <mj-body background-color="#f2f2f2" width="600px">
     <mj-include path="./partials/oortcloud-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -26,14 +26,14 @@
 
         <mj-text mj-class="h2">The error</mj-text>
         <mj-text>
-          <pre style="white-space:pre-wrap;word-break:break-word;font-size:12px;line-height:1.5;background:#f4f6f9;padding:12px;border-radius:6px;margin:0;">{{error}}</pre>
+          <pre style="white-space:pre-wrap;word-break:break-word;font-size:12px;line-height:1.5;background:#f2f2f2;padding:12px;border-radius:6px;margin:0;">{{error}}</pre>
         </mj-text>
 
         <mj-text mj-class="h2">What to do</mj-text>
         <mj-text>
-          <strong style="color:#16191f;">1. Find the cause</strong> from the error above and the provisioner's logs (afiax-services, namespace afiax).<br />
-          <strong style="color:#16191f;">2. Fix it,</strong> then open the job and choose <strong>Retry</strong>.<br />
-          <strong style="color:#16191f;">3. Check the portal</strong> shows the product as Active: the customer gets the "ready" email by themselves.
+          <strong style="color:#000000;">1. Find the cause</strong> from the error above and the provisioner's logs (afiax-services, namespace afiax).<br />
+          <strong style="color:#000000;">2. Fix it,</strong> then open the job and choose <strong>Retry</strong>.<br />
+          <strong style="color:#000000;">3. Check the portal</strong> shows the product as Active: the customer gets the "ready" email by themselves.
         </mj-text>
         <mj-button href="{{jobsUrl}}">Open the job</mj-button>
         <mj-text mj-class="small" padding="0 0 18px 0">

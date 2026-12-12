@@ -5,7 +5,7 @@
     <mj-preview>{{caseCount}} {{diseaseName}} cases in {{windowLabel}} {{placePhrase}}. Verify the cases and notify surveillance coordinators.</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#f4f6f9" width="600px">
+  <mj-body background-color="#f2f2f2" width="600px">
     <mj-include path="./partials/afiax-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -14,7 +14,7 @@
 
         <mj-text mj-class="h1">Possible {{diseaseName}} outbreak {{placePhrase}}</mj-text>
         <mj-text>
-          Afiax has counted <strong style="color:#16191f;">{{caseCount}} {{diseaseName}} cases in {{windowLabel}}</strong> {{placePhrase}}{{#projectName}}, recorded by {{projectName}}{{/projectName}}. That reaches the alert threshold of {{threshold}} cases, so it may be an outbreak and needs a response now.
+          Afiax has counted <strong style="color:#000000;">{{caseCount}} {{diseaseName}} cases in {{windowLabel}}</strong> {{placePhrase}}{{#projectName}}, recorded by {{projectName}}{{/projectName}}. That reaches the alert threshold of {{threshold}} cases, so it may be an outbreak and needs a response now.
         </mj-text>
         <mj-text>
           You're getting this because this address is on the outbreak alert list for {{#projectName}}{{projectName}}{{/projectName}}{{^projectName}}this organisation{{/projectName}}.
@@ -46,7 +46,7 @@
         <mj-text mj-class="h2">What to do now</mj-text>
         <mj-raw>{{#recommendedActions}}</mj-raw>
         <mj-text>
-          <strong style="color:#16191f;">{{number}}.</strong> {{text}}
+          <strong style="color:#000000;">{{number}}.</strong> {{text}}
         </mj-text>
         <mj-raw>{{/recommendedActions}}</mj-raw>
         <mj-raw>{{#reportUrl}}</mj-raw>
@@ -67,7 +67,7 @@
         <mj-text padding="8px 0 18px 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#16191f;">Questions?</strong><br />
+              <strong style="color:#000000;">Questions?</strong><br />
               About the cases: contact {{#countyScope}}the facilities listed above{{/countyScope}}{{^countyScope}}{{placeLabel}}{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}}{{/countyScope}}.<br />
               About this alert or the alert rule: email Afiax support at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a> and quote {{eventId}}.
             </td></tr>

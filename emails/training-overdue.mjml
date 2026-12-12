@@ -5,7 +5,7 @@
     <mj-preview>{{#isManager}}{{personName}} has overdue required training.{{/isManager}}{{^isManager}}Open each course straight from this email.{{/isManager}}</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#f4f6f9" width="600px">
+  <mj-body background-color="#f2f2f2" width="600px">
     <mj-include path="./partials/oortcloud-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -20,7 +20,7 @@
             {{#courses}}
             <tr><td class="v" style="font-weight:400;">
               <strong>{{#url}}<a href="{{url}}">{{title}}</a>{{/url}}{{^url}}{{title}}{{/url}}</strong><br />
-              <span style="color:#6b7280;">Was due {{dueOn}}{{#lessons}} · {{lessons}} lessons{{/lessons}}</span>
+              <span style="color:#666666;">Was due {{dueOn}}{{#lessons}} · {{lessons}} lessons{{/lessons}}</span>
             </td></tr>
             {{/courses}}
           </table>
@@ -46,7 +46,7 @@
         <mj-text padding="8px 0 0 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#16191f;">Questions about the training?</strong><br />
+              <strong style="color:#000000;">Questions about the training?</strong><br />
               Email <a href="mailto:{{trainingContact}}">{{trainingContact}}</a>.
             </td></tr>
           </table>
