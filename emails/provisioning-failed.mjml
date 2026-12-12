@@ -31,9 +31,9 @@
 
         <mj-text mj-class="h2">What to do</mj-text>
         <mj-text>
-          <strong style="color:#000000;">1. Find the cause</strong> from the error above and the provisioner's logs (afiax-services, namespace afiax).<br />
-          <strong style="color:#000000;">2. Fix it,</strong> then open the job and choose <strong>Retry</strong>.<br />
-          <strong style="color:#000000;">3. Check the portal</strong> shows the product as Active: the customer gets the "ready" email by themselves.
+          <strong class="em-strong">1. Find the cause</strong> from the error above and the provisioner's logs (afiax-services, namespace afiax).<br />
+          <strong class="em-strong">2. Fix it,</strong> then open the job and choose <strong>Retry</strong>.<br />
+          <strong class="em-strong">3. Check the portal</strong> shows the product as Active: the customer gets the "ready" email by themselves.
         </mj-text>
         <mj-button href="{{jobsUrl}}">Open the job</mj-button>
         <mj-text mj-class="small" padding="0 0 18px 0">

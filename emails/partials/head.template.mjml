@@ -1,7 +1,6 @@
 <mjml>
   <mj-head>
-    <!-- Buttons use --accent-dark: white on Precision red #f50537 is 4.23:1, under WCAG AA 4.5:1 for
-         button-size text; #c8042c is 5.98:1. -->
+    <!-- Buttons use --action-bg: the design system keeps it WCAG AA with white text (its build checks). -->
     <!-- Light design only. Declaring "light" stops Apple Mail recolouring it; Gmail and Outlook
          apply their own dark mode, which this simple design survives. -->
     <mj-raw>
@@ -13,7 +12,7 @@
       <mj-all font-family="Archivo, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" />
       <mj-section padding="0" />
       <mj-text color="%body%" font-size="15px" line-height="1.6" padding="0 0 14px 0" />
-      <mj-button background-color="%accent-dark%" color="#ffffff" border-radius="%radius-btn%" font-size="15px" font-weight="700" inner-padding="13px 28px" padding="6px 0 10px 0" align="left" />
+      <mj-button background-color="%action-bg%" color="#ffffff" border-radius="%radius-btn%" font-size="15px" font-weight="700" inner-padding="13px 28px" padding="6px 0 10px 0" align="left" />
       <mj-divider border-color="%line%" border-width="1px" padding="10px 0 20px 0" />
       <mj-class name="h1" color="%ink%" font-size="24px" line-height="1.3" font-weight="%heading-weight%" padding="0 0 14px 0" />
       <mj-class name="h2" color="%ink%" font-size="16px" line-height="1.4" font-weight="%heading-weight%" padding="6px 0 8px 0" />
@@ -22,12 +21,14 @@
     <!-- Inlined at build time: mail goes out through our own SMTP relay, which does not inline CSS. -->
     <mj-style inline="inline">
       a { color: %accent-dark%; }
+      .em-strong { color: %ink%; }
+      .em-muted { color: %muted%; }
       .em-details { width: 100%; border-collapse: collapse; background: %soft%; border: 1px solid %line%; border-radius: %radius%; }
       .em-details td { padding: 8px 14px; font-size: 14px; line-height: 1.45; vertical-align: top; border-bottom: 1px solid %line%; }
       .em-details .k { color: %muted%; white-space: nowrap; width: 1%; padding-right: 18px; }
       .em-details .v { color: %ink%; font-weight: 500; }
       .em-url { word-break: break-all; color: %muted%; }
-      .em-help { width: 100%; border-collapse: collapse; background: %soft%; border-left: 4px solid %accent%; }
+      .em-help { width: 100%; border-collapse: collapse; background: %soft%; border-left: 4px solid %accent-2%; }
       .em-help td { padding: 14px 16px; font-size: 14px; line-height: 1.55; color: %body%; }
       .em-warn { width: 100%; border-collapse: collapse; background: #FFF7ED; border-left: 4px solid #C2410C; }
       .em-cases { width: 100%; border-collapse: collapse; border: 1px solid %line%; }
@@ -41,7 +42,7 @@
     <mj-style>
       .frappe-content a { color: %accent-dark%; }
       .frappe-content p { margin: 0 0 14px 0; }
-      .frappe-content .btn, .frappe-content .btn-primary { display: inline-block; background: %accent-dark%; color: #ffffff; padding: 12px 26px; border-radius: %radius-btn%; text-decoration: none; font-weight: 700; }
+      .frappe-content .btn, .frappe-content .btn-primary { display: inline-block; background: %action-bg%; color: #ffffff; padding: 12px 26px; border-radius: %radius-btn%; text-decoration: none; font-weight: 700; }
     </mj-style>
   </mj-head>
 </mjml>

@@ -1,5 +1,5 @@
 <!-- Brand bar and logo. The alt text names the brand when images are blocked. -->
-<mj-section background-color="%accent%" padding="0">
+<mj-section background-color="%accent-2%" padding="0">
   <mj-column>
     <mj-spacer height="4px" />
   </mj-column>

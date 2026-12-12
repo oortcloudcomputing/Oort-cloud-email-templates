@@ -14,7 +14,7 @@
         <mj-text mj-class="h1">Confirm your new sign-in email</mj-text>
         <mj-text>Hello{{#firstName}} {{firstName}}{{/firstName}},</mj-text>
         <mj-text>
-          {{#changedByName}}{{changedByName}}, an administrator{{#projectName}} at {{projectName}}{{/projectName}},{{/changedByName}}{{^changedByName}}An administrator{{#projectName}} at {{projectName}}{{/projectName}}{{/changedByName}} changed the email address you use to sign in to Afiax. From now on you sign in with this address, <strong style="color:#000000;">{{newEmail}}</strong>.
+          {{#changedByName}}{{changedByName}}, an administrator{{#projectName}} at {{projectName}}{{/projectName}},{{/changedByName}}{{^changedByName}}An administrator{{#projectName}} at {{projectName}}{{/projectName}}{{/changedByName}} changed the email address you use to sign in to Afiax. From now on you sign in with this address, <strong class="em-strong">{{newEmail}}</strong>.
         </mj-text>
 
         <mj-text padding="4px 0 22px 0">
@@ -28,14 +28,14 @@
 
         <mj-text mj-class="h2">What to do</mj-text>
         <mj-text padding="0 0 4px 0">
-          <strong style="color:#000000;">1. Confirm this address.</strong> This tells Afiax that emails sent here really reach you, including password-reset emails.
+          <strong class="em-strong">1. Confirm this address.</strong> This tells Afiax that emails sent here really reach you, including password-reset emails.
         </mj-text>
         <mj-button href="{{verifyUrl}}">Confirm my email</mj-button>
         <mj-text mj-class="small" padding="0 0 18px 0">
           If the button doesn't work, copy this link into your browser:<br /><span class="em-url">{{verifyUrl}}</span>
         </mj-text>
         <mj-text>
-          <strong style="color:#000000;">2. Sign in with {{newEmail}}</strong> next time, at <a href="{{signInUrl}}">{{signInHost}}</a>. Your password and two-step sign-in stay the same.
+          <strong class="em-strong">2. Sign in with {{newEmail}}</strong> next time, at <a href="{{signInUrl}}">{{signInHost}}</a>. Your password and two-step sign-in stay the same.
         </mj-text>
 
         <mj-text mj-class="h2">What happens next</mj-text>
@@ -46,7 +46,7 @@
         <mj-text padding="8px 0 18px 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#000000;">Not you?</strong><br />
+              <strong class="em-strong">Not you?</strong><br />
               If you don't have an Afiax account, this may have been sent to the wrong address. Don't confirm it. Tell Afiax support at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a> so the account can be corrected.
             </td></tr>
           </table>

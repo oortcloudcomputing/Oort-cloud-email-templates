@@ -20,7 +20,7 @@
             {{#courses}}
             <tr><td class="v" style="font-weight:400;">
               <strong>{{#url}}<a href="{{url}}">{{title}}</a>{{/url}}{{^url}}{{title}}{{/url}}</strong><br />
-              <span style="color:#666666;">Was due {{dueOn}}{{#lessons}} · {{lessons}} lessons{{/lessons}}</span>
+              <span class="em-muted">Was due {{dueOn}}{{#lessons}} · {{lessons}} lessons{{/lessons}}</span>
             </td></tr>
             {{/courses}}
           </table>
@@ -46,7 +46,7 @@
         <mj-text padding="8px 0 0 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#000000;">Questions about the training?</strong><br />
+              <strong class="em-strong">Questions about the training?</strong><br />
               Email <a href="mailto:{{trainingContact}}">{{trainingContact}}</a>.
             </td></tr>
           </table>

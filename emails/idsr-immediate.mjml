@@ -14,7 +14,7 @@
 
         <mj-text mj-class="h1">{{diseaseName}} case at {{facilityName}}</mj-text>
         <mj-text>
-          A <strong style="color:#000000;">{{caseStatus}}</strong> case of <strong style="color:#000000;">{{diseaseName}}</strong> was recorded at {{facilityName}}. {{diseaseName}} is immediately notifiable under IDSR, so Afiax sends this notification straight away.
+          A <strong class="em-strong">{{caseStatus}}</strong> case of <strong class="em-strong">{{diseaseName}}</strong> was recorded at {{facilityName}}. {{diseaseName}} is immediately notifiable under IDSR, so Afiax sends this notification straight away.
         </mj-text>
         <mj-text>
           You're getting this because this address is the IDSR notification contact for {{#projectName}}{{projectName}}{{/projectName}}{{^projectName}}this organisation{{/projectName}}.
@@ -37,7 +37,7 @@
         <mj-text padding="0 0 18px 0">
           <table class="em-warn" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#000000;">This case is not in KHIS yet</strong><br />
+              <strong class="em-strong">This case is not in KHIS yet</strong><br />
               Afiax couldn't submit it to KHIS. It will try again every hour, and you won't get another email when it does. Until then, this email is the notification: follow your usual IDSR reporting for this case.
             </td></tr>
           </table>
@@ -50,13 +50,13 @@
 
         <mj-text mj-class="h2">What to do now</mj-text>
         <mj-text>
-          <strong style="color:#000000;">1. Contact {{facilityName}}</strong>{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}} to confirm the case and get the case details you need.
+          <strong class="em-strong">1. Contact {{facilityName}}</strong>{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}} to confirm the case and get the case details you need.
         </mj-text>
         <mj-text>
-          <strong style="color:#000000;">2. Follow the IDSR technical guidelines for {{diseaseName}}:</strong> case investigation, specimen collection for laboratory confirmation, and control measures.
+          <strong class="em-strong">2. Follow the IDSR technical guidelines for {{diseaseName}}:</strong> case investigation, specimen collection for laboratory confirmation, and control measures.
         </mj-text>
         <mj-text>
-          <strong style="color:#000000;">3. Pass it on</strong> to the sub-county or county surveillance coordinator if that isn't you.
+          <strong class="em-strong">3. Pass it on</strong> to the sub-county or county surveillance coordinator if that isn't you.
         </mj-text>
 
         <mj-text mj-class="h2">What happens next</mj-text>
@@ -67,7 +67,7 @@
         <mj-text padding="8px 0 18px 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#000000;">Questions?</strong><br />
+              <strong class="em-strong">Questions?</strong><br />
               About the case: contact {{facilityName}}{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}}.<br />
               About this notification or KHIS delivery: email Afiax support at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a> and quote {{reference}}.
             </td></tr>

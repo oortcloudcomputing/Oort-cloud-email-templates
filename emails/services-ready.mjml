@@ -26,7 +26,7 @@
             <tr><td class="v" style="font-weight:400;">
               <strong>{{name}}</strong>{{#purpose}}: {{purpose}}{{/purpose}}<br />
               <a href="{{url}}">{{url}}</a>
-              {{#firstStep}}<br /><span style="color:#666666;">First: {{firstStep}}</span>{{/firstStep}}
+              {{#firstStep}}<br /><span class="em-muted">First: {{firstStep}}</span>{{/firstStep}}
             </td></tr>
             {{/services}}
           </table>
@@ -52,7 +52,7 @@
         <mj-text padding="8px 0 0 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#000000;">Need help?</strong><br />
+              <strong class="em-strong">Need help?</strong><br />
               Email Oortcloud support at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.
               {{#helpUrl}}<br /><a href="{{helpUrl}}">Read the getting-started guide</a>{{/helpUrl}}
             </td></tr>
