@@ -1,0 +1,29 @@
+<mjml lang="en" dir="ltr">
+  <!-- Frappe's email layout (templates/emails/standard.html) in the afiax look: every email Frappe
+       sends itself (LMS enrolments, certificates, notifications) arrives in the kit's design.
+       Jinja, not Mustache: Frappe fills {{ content }}, {{ header }} and {{ footer }}. -->
+  <mj-head>
+    <mj-include path="./partials/afiax-head.mjml" />
+    <mj-title>{{ subject or "" }}</mj-title>
+  </mj-head>
+
+  <mj-body background-color="#f4f6f9" width="600px">
+    <mj-include path="./partials/afiax-header.mjml" />
+
+    <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
+      <mj-column>
+        <mj-raw>{% if header %}</mj-raw>
+        <mj-text mj-class="h1">{{ header }}</mj-text>
+        <mj-raw>{% endif %}</mj-raw>
+        <mj-text css-class="frappe-content">{{ content }}</mj-text>
+        <mj-raw>{% if footer %}</mj-raw>
+        <mj-divider />
+        <mj-text mj-class="small" padding="0">{{ footer }}</mj-text>
+        <mj-raw>{% endif %}</mj-raw>
+        <mj-text padding="0">{{ print_html or "" }}</mj-text>
+      </mj-column>
+    </mj-section>
+
+    <mj-include path="./partials/afiax-footer.mjml" />
+  </mj-body>
+</mjml>

@@ -131,9 +131,24 @@ function writePreviewIndex(built) {
   );
 }
 
+// Frappe's own email layout per brand (emails/frappe-<brand>.layout.mjml -> dist/frappe/<brand>-standard.html).
+// A Frappe app ships it as templates/emails/standard.html, which overrides Frappe's. Jinja, so no
+// Mustache check; the brand partials are the same as the emails'.
+async function buildFrappeLayouts() {
+  mkdirSync(join(distDir, 'frappe'), { recursive: true });
+  for (const file of readdirSync(emailsDir).filter((f) => f.endsWith('.layout.mjml')).sort()) {
+    const path = join(emailsDir, file);
+    const { html, errors } = await mjml2html(readFileSync(path, 'utf8'), { filePath: path, validationLevel: 'strict', ignoreIncludes: false, keepComments: false });
+    if (errors?.length) throw new Error(`${file}:\n${errors.map((e) => `  ${e.formattedMessage ?? e.message}`).join('\n')}`);
+    const brand = basename(file, '.layout.mjml').replace(/^frappe-/, '');
+    writeFileSync(join(distDir, 'frappe', `${brand}-standard.html`), stripDeadIE(html, file));
+    console.log(`  ${file} -> dist/frappe/${brand}-standard.html`);
+  }
+}
+
 export async function buildEmails() {
   rmSync(distDir, { recursive: true, force: true });
-  const files = readdirSync(emailsDir).filter((f) => f.endsWith('.mjml')).sort();
+  const files = readdirSync(emailsDir).filter((f) => f.endsWith('.mjml') && !f.endsWith('.layout.mjml')).sort();
   console.log(`Building ${files.length} email${files.length === 1 ? '' : 's'}...`);
   const built = [];
   for (const file of files) built.push(await buildEmail(file));
@@ -142,6 +157,7 @@ export async function buildEmails() {
   // The console also sends one Afiax email: "You've been added to <facility>" (one identity per person)
   writePythonData(built, 'afiax');
   writePreviewIndex(built);
+  await buildFrappeLayouts();
   console.log('Done. Previews: dist/preview/index.html');
 }
 

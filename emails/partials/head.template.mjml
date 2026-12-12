@@ -34,5 +34,12 @@
       .em-cases td { padding: 7px 6px; font-size: 13px; color: %body%; border-bottom: 1px solid %line%; vertical-align: top; }
       .em-warn td { padding: 14px 16px; font-size: 14px; line-height: 1.55; color: %body%; }
     </mj-style>
+    <!-- Frappe's layout (frappe-<brand>.layout.mjml) gets its content at send time, after the build
+         inlined the styles above: these stay in the head, and Frappe's inliner applies them. -->
+    <mj-style>
+      .frappe-content a { color: %accent-dark%; }
+      .frappe-content p { margin: 0 0 14px 0; }
+      .frappe-content .btn, .frappe-content .btn-primary { display: inline-block; background: %accent%; color: #ffffff; padding: 12px 26px; border-radius: %radius-btn%; text-decoration: none; font-weight: 700; }
+    </mj-style>
   </mj-head>
 </mjml>
