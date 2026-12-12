@@ -5,7 +5,7 @@
     <mj-preview>A {{caseStatus}} case of {{diseaseName}} was recorded at {{facilityName}}. {{#khisAccepted}}Reported to KHIS.{{/khisAccepted}}{{^khisAccepted}}Not yet in KHIS.{{/khisAccepted}}</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#F1F5F9" width="600px">
+  <mj-body background-color="#f4f6f9" width="600px">
     <mj-include path="./partials/afiax-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -14,7 +14,7 @@
 
         <mj-text mj-class="h1">{{diseaseName}} case at {{facilityName}}</mj-text>
         <mj-text>
-          A <strong style="color:#1B2A4A;">{{caseStatus}}</strong> case of <strong style="color:#1B2A4A;">{{diseaseName}}</strong> was recorded at {{facilityName}}. {{diseaseName}} is immediately notifiable under IDSR, so Afiax sends this notification straight away.
+          A <strong style="color:#16191f;">{{caseStatus}}</strong> case of <strong style="color:#16191f;">{{diseaseName}}</strong> was recorded at {{facilityName}}. {{diseaseName}} is immediately notifiable under IDSR, so Afiax sends this notification straight away.
         </mj-text>
         <mj-text>
           You're getting this because this address is the IDSR notification contact for {{#projectName}}{{projectName}}{{/projectName}}{{^projectName}}this organisation{{/projectName}}.
@@ -37,7 +37,7 @@
         <mj-text padding="0 0 18px 0">
           <table class="em-warn" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#1B2A4A;">This case is not in KHIS yet</strong><br />
+              <strong style="color:#16191f;">This case is not in KHIS yet</strong><br />
               Afiax couldn't submit it to KHIS. It will try again every hour, and you won't get another email when it does. Until then, this email is the notification: follow your usual IDSR reporting for this case.
             </td></tr>
           </table>
@@ -50,13 +50,13 @@
 
         <mj-text mj-class="h2">What to do now</mj-text>
         <mj-text>
-          <strong style="color:#1B2A4A;">1. Contact {{facilityName}}</strong>{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}} to confirm the case and get the case details you need.
+          <strong style="color:#16191f;">1. Contact {{facilityName}}</strong>{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}} to confirm the case and get the case details you need.
         </mj-text>
         <mj-text>
-          <strong style="color:#1B2A4A;">2. Follow the IDSR technical guidelines for {{diseaseName}}:</strong> case investigation, specimen collection for laboratory confirmation, and control measures.
+          <strong style="color:#16191f;">2. Follow the IDSR technical guidelines for {{diseaseName}}:</strong> case investigation, specimen collection for laboratory confirmation, and control measures.
         </mj-text>
         <mj-text>
-          <strong style="color:#1B2A4A;">3. Pass it on</strong> to the sub-county or county surveillance coordinator if that isn't you.
+          <strong style="color:#16191f;">3. Pass it on</strong> to the sub-county or county surveillance coordinator if that isn't you.
         </mj-text>
 
         <mj-text mj-class="h2">What happens next</mj-text>
@@ -67,7 +67,7 @@
         <mj-text padding="8px 0 18px 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#1B2A4A;">Questions?</strong><br />
+              <strong style="color:#16191f;">Questions?</strong><br />
               About the case: contact {{facilityName}}{{#facilityPhone}} on {{facilityPhone}}{{/facilityPhone}}.<br />
               About this notification or KHIS delivery: email Afiax support at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a> and quote {{reference}}.
             </td></tr>

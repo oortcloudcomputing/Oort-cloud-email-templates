@@ -5,7 +5,7 @@
     <mj-preview>Set up your sign-in, then here's where you'll work.</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#F1F5F9" width="600px">
+  <mj-body background-color="#f4f6f9" width="600px">
     <mj-include path="./partials/oortcloud-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -54,7 +54,7 @@
         <mj-text padding="4px 0 18px 0">
           <table class="em-details" role="presentation" cellpadding="0" cellspacing="0">
             {{#courses}}
-            <tr><td class="v" style="font-weight:400;"><strong>{{#url}}<a href="{{url}}">{{title}}</a>{{/url}}{{^url}}{{title}}{{/url}}</strong><br /><span style="color:#64748B;">Due {{dueOn}}</span></td></tr>
+            <tr><td class="v" style="font-weight:400;"><strong>{{#url}}<a href="{{url}}">{{title}}</a>{{/url}}{{^url}}{{title}}{{/url}}</strong><br /><span style="color:#6b7280;">Due {{dueOn}}</span></td></tr>
             {{/courses}}
           </table>
         </mj-text>
@@ -70,7 +70,7 @@
         <mj-text padding="8px 0 18px 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#1B2A4A;">Need help?</strong><br />
+              <strong style="color:#16191f;">Need help?</strong><br />
               About your work: {{#managerName}}ask {{managerName}}{{#managerEmail}} at <a href="mailto:{{managerEmail}}">{{managerEmail}}</a>{{/managerEmail}}.{{/managerName}}{{^managerName}}ask your manager.{{/managerName}}<br />
               Trouble signing in: email <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.
             </td></tr>

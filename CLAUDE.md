@@ -113,7 +113,19 @@ dist/                  # build output, committed: <brand>/, preview/, node/email
 
 ```bash
 npm run build:emails   # emails/* → dist/; open dist/preview/index.html to look at them
+node scripts/sync-design-tokens.mjs   # after an Oortcloud Design System release: regenerate the brand partials
+node scripts/render-logos.mjs         # after a logo change: brand/*.png (then upload to each website's /brand/email/)
 ```
+
+- **Look = the Oortcloud Design System.** `emails/partials/<brand>-head.mjml` and `-header.mjml` are
+  generated from `head.template.mjml` / `header.template.mjml` with the design system's tokens
+  (`tokens.css` + `themes/afiax.css` or `themes/oortcloud.css`, read from the sibling clone
+  `../oortcloud-design-system` or `DESIGN_SYSTEM=`). Edit the templates, never the generated files.
+  Email bodies use only the design system's neutral colours (ink `#16191f`, muted `#6b7280`, soft
+  `#f4f6f9`), which both themes share. The orange warning box is the one colour of our own.
+- **Logos are hosted PNGs** (Gmail and Outlook don't show SVG): www.afiax.africa/brand/email/afiax-logo.png
+  and www.oortcloudcomputing.co.ke/brand/email/oortcloud-logo.png, rendered at 3x by `render-logos.mjs`
+  from the websites' SVGs. The alt text names the brand when images are blocked.
 
 - Placeholders are a Mustache **subset**: `{{name}}`, `{{#name}}…{{/name}}`, `{{^name}}…{{/name}}`,
   `{{! comment }}`. The build fails on anything else (partials, `{{{raw}}}`), because the Afiax

@@ -1,0 +1,11 @@
+<!-- Brand bar and logo. The alt text names the brand when images are blocked. -->
+<mj-section background-color="%accent%" padding="0">
+  <mj-column>
+    <mj-spacer height="4px" />
+  </mj-column>
+</mj-section>
+<mj-section background-color="#ffffff" padding="24px 32px 6px 32px">
+  <mj-column>
+    <mj-image src="%logo-url%" alt="%logo-alt%" href="%site-url%" width="%logo-width%px" height="%logo-height%px" align="left" padding="0" />
+  </mj-column>
+</mj-section>

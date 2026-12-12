@@ -5,7 +5,7 @@
     <mj-preview>Your services are set up. Here's where to start.</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#F1F5F9" width="600px">
+  <mj-body background-color="#f4f6f9" width="600px">
     <mj-include path="./partials/oortcloud-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -26,7 +26,7 @@
             <tr><td class="v" style="font-weight:400;">
               <strong>{{name}}</strong>{{#purpose}}: {{purpose}}{{/purpose}}<br />
               <a href="{{url}}">{{url}}</a>
-              {{#firstStep}}<br /><span style="color:#64748B;">First: {{firstStep}}</span>{{/firstStep}}
+              {{#firstStep}}<br /><span style="color:#6b7280;">First: {{firstStep}}</span>{{/firstStep}}
             </td></tr>
             {{/services}}
           </table>
@@ -52,7 +52,7 @@
         <mj-text padding="8px 0 0 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#1B2A4A;">Need help?</strong><br />
+              <strong style="color:#16191f;">Need help?</strong><br />
               Email Oortcloud support at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a>.
               {{#helpUrl}}<br /><a href="{{helpUrl}}">Read the getting-started guide</a>{{/helpUrl}}
             </td></tr>

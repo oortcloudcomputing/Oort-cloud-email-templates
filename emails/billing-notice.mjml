@@ -5,7 +5,7 @@
     <mj-preview>{{preview}}</mj-preview>
   </mj-head>
 
-  <mj-body background-color="#F1F5F9" width="600px">
+  <mj-body background-color="#f4f6f9" width="600px">
     <mj-include path="./partials/oortcloud-header.mjml" />
 
     <mj-section background-color="#ffffff" padding="18px 32px 30px 32px">
@@ -34,11 +34,11 @@
         <mj-text mj-class="h2">How to pay</mj-text>
         <mj-raw>{{#mpesaPaybill}}</mj-raw>
         <mj-text>
-          <strong style="color:#1B2A4A;">M-Pesa:</strong> Lipa na M-Pesa, Pay Bill, business number <strong>{{mpesaPaybill}}</strong>, account number <strong>{{mpesaAccount}}</strong>{{#amount}}, amount KES {{amount}}{{/amount}}. It's matched to your bill automatically.
+          <strong style="color:#16191f;">M-Pesa:</strong> Lipa na M-Pesa, Pay Bill, business number <strong>{{mpesaPaybill}}</strong>, account number <strong>{{mpesaAccount}}</strong>{{#amount}}, amount KES {{amount}}{{/amount}}. It's matched to your bill automatically.
         </mj-text>
         <mj-raw>{{/mpesaPaybill}}</mj-raw>
         <mj-text>
-          <strong style="color:#1B2A4A;">M-Pesa prompt or card:</strong> open Bills and payments in your portal and choose Pay.
+          <strong style="color:#16191f;">M-Pesa prompt or card:</strong> open Bills and payments in your portal and choose Pay.
         </mj-text>
         <mj-button href="{{billingUrl}}">Open bills and payments</mj-button>
         <mj-raw>{{/showPay}}</mj-raw>
@@ -53,7 +53,7 @@
         <mj-text padding="8px 0 0 0">
           <table class="em-help" role="presentation" cellpadding="0" cellspacing="0">
             <tr><td>
-              <strong style="color:#1B2A4A;">Questions about your bill?</strong><br />
+              <strong style="color:#16191f;">Questions about your bill?</strong><br />
               Email Oortcloud at <a href="mailto:{{supportEmail}}">{{supportEmail}}</a> and quote {{#invoiceNumber}}{{invoiceNumber}}{{/invoiceNumber}}{{^invoiceNumber}}{{tenantId}}{{/invoiceNumber}}.
               {{#showPay}}<br />Already paid? Thank you, you can ignore this. Payments can take a few minutes to show in the portal.{{/showPay}}
             </td></tr>
